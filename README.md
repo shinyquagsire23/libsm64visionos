@@ -2,7 +2,12 @@
 
 ## Building
 
-First build libsm64.framework using
+Pull submodules with:
+```
+git submodule update --init --recursive --remote
+```
+
+Then build libsm64.framework using
 ```
 build_and_repack.sh
 ```
